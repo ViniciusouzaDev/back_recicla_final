@@ -1,0 +1,16 @@
+{
+  "total_reciclaveis": 0,
+  "detalhes": {},
+  "todas_deteccoes": [
+    {
+      "nome": "tie",
+      "conf": 0.27975964546203613,
+      "bbox": [
+        3084,
+        802,
+        3455,
+        1675
+      ]
+    }
+  ]
+}

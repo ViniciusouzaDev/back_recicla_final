@@ -1,0 +1,16 @@
+{
+  "total_reciclaveis": 0,
+  "detalhes": {},
+  "todas_deteccoes": [
+    {
+      "nome": "cat",
+      "conf": 0.34412261843681335,
+      "bbox": [
+        2191,
+        85,
+        3448,
+        2583
+      ]
+    }
+  ]
+}
